@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vibware - sound console</title>
+
+    <link rel="icon" type="image/x-icon" href="assets/images/access_logo.png">
+
+    <link rel="stylesheet" href="css/utilities/console-frame.css" type="text/css" media="all">
+    <link href="css/style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="stylesheet" href="css/struo-page.css">
+  </head>
+  <body>
+  <div class="terminal-wrapper">
+  
+    <div class="terminal">
+    
+      <div class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="assets/images/access_logo.png" alt="vibware logo">
+        </a>
+      </div>
+        
+      <nav class="nav-strip">
+        <a href="audio.html">audio</a>
+        <a href="video.html">video</a>        
+        <a href="disco.html">disco</a> 
+        <a href="struo.html">struo</a>
+      </nav>
+      
+      <div class="console-frame">
+        <div class="console-header"></div>
+          <div class="console-body">
+            <section class="app-page">
+
+              <!-- GALLERY: add more images to data-images (comma separated) and it starts cycling -->
+              <div class="app-gallery" data-images="assets/images/soundconsole/SOUNDCONSOLE_icon.png">
+                <img src="assets/images/soundconsole/SOUNDCONSOLE_icon.png" alt="Sound Console">
+              </div>
+
+              <h2 class="app-title">SOUND CONSOLE</h2>
+
+              <hr class="app-separator">
+
+              <div class="app-details">
+                <div class="app-info">
+                  <p>volume mixer</p>
+                  <p class="indent">menu bar</p>
+                  <p>mute · solo · volume, per app</p>
+                  <p class="indent">for macOS 26.6+</p>
+                </div>
+
+                <div class="app-get">
+                  <p class="app-file">SoundConsole.dmg · 1.3 MB</p>
+                  <!-- not clickable yet. when ready, swap for:
+                  <a class="app-button" href="LINK_TO_DMG" download>GET</a> -->
+                  <span class="app-button is-disabled" aria-disabled="true">WIP</span>
+                </div>
+              </div>
+
+            </section>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/gallery.js"></script>
+</body>
+</html>
