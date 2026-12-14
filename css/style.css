@@ -1,6 +1,7 @@
 @font-face {
   font-family: 'windows';
   src: url('../assets/fonts/windows-bold.ttf') format('truetype');
+  font-weight: normal;
 }
 
 /* Reset & Body */
@@ -166,4 +167,12 @@ pre, code {
 
 .fade.show {
   opacity: 1;
+}
+/* the font is already bold — stop browsers adding fake bold on top */
+h1, h2, h3, h4, b, strong, .album-title {
+  font-weight: normal;
+}
+
+body {
+  font-synthesis: none;
 }
