@@ -10,8 +10,8 @@ html, body {
 }
 
 body {
-  background-color: #001ed6;
-  color: #F281F4;
+  background-color: #FFFFFF;
+  color: #000000;
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -31,8 +31,8 @@ body {
 }
 
 .terminal {
-  background-color: #001ed6;
-  color: #F281F4;
+  background-color: #FFFFFF;
+  color: #000000;
   border-radius: 1px;
   overflow-x: hidden;
   text-align: left;
@@ -75,8 +75,8 @@ body {
 .nav-strip {
   position: relative;
   width: 100%;
-  background-color: #001ed6;
-  color: #F281F4;
+  background-color: #FFFFFF;
+  color: #000000;
   padding-top: 1rem;
   display: flex;
   flex-wrap: wrap;
@@ -87,10 +87,10 @@ body {
 }
 
 /* Links */
-a:link { color: #F281F4; }
-a:visited { color: #F281F4; }
-a:hover { color: #C070C0; }
-a:active { color: #F2CFF2; }
+a:link { color: #000000; }
+a:visited { color: #000000; }
+a:hover { color: #555555; }
+a:active { color: #888888; }
 
 /* Font consistency */
 pre, code {
@@ -144,7 +144,7 @@ pre, code {
   .nav-strip {
     width: 100%;
     padding: 0.75rem 0;
-    background-color: #001ed6;
+    background-color: #FFFFFF;
     display: flex;
     justify-content: space-around;
     align-items: center;

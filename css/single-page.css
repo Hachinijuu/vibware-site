@@ -1,0 +1,102 @@
+/* single release page: cover left, links right; stacks on phones */
+
+.console-body {
+  border: none;
+  padding: 0;
+}
+
+.single {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.6rem 0 2.5rem;
+}
+
+/* COVER — animated by default, click to pause */
+
+.single-cover {
+  position: relative;
+  display: block;
+  width: 280px;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.single-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.single-cover .still { opacity: 0; }
+.single.is-paused .single-cover .gif { opacity: 0; }
+.single.is-paused .single-cover .still { opacity: 1; }
+
+/* TITLE ROW — same as the audio grid */
+
+.single-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.single-meta .album-title {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-align: left;
+}
+
+.single-toggle {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #000000;
+  font-family: inherit;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.single-toggle:hover { color: #555555; }
+
+/* LINKS — same format as the hover overlay */
+
+.single-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.single-links a {
+  font-size: 1.2rem;
+  letter-spacing: 0.15em;
+  text-decoration: underline;
+}
+
+/* PHONES — stack */
+
+@media (max-width: 680px) {
+  .single {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1.4rem;
+  }
+
+  .single-left {
+    width: 70vw;
+    max-width: 300px;
+  }
+
+  .single-cover {
+    width: 100%;
+  }
+}

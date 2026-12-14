@@ -41,12 +41,13 @@
   font-size: 1.1rem;
   font-weight: normal;
   letter-spacing: 0.1em;
+  text-align: center;
 }
 
 .app-separator {
   border: none;
   height: 4px;
-  background: #F281F4;
+  background: #000000;
   margin: 0.9rem 0 1.4rem;
 }
 
@@ -88,16 +89,16 @@
   align-items: center;
   width: 180px;
   height: 72px;
-  background: #F281F4;
-  color: #001ed6;
+  background: #000000;
+  color: #FFFFFF;
   font-size: 1.4rem;
   letter-spacing: 0.2em;
   text-decoration: none;
 }
 
 a.app-button:link,
-a.app-button:visited { color: #001ed6; }
-a.app-button:hover { background: #C070C0; color: #001ed6; }
+a.app-button:visited { color: #FFFFFF; }
+a.app-button:hover { background: #555555; color: #FFFFFF; }
 
 .app-button.is-disabled {
   cursor: not-allowed;

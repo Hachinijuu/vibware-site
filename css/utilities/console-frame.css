@@ -14,19 +14,19 @@
   background:
     linear-gradient(
       to bottom,
-      #F281F4 0 5px,        /* thick top line */
+      #000000 0 5px,        /* thick top line */
       transparent 5px 7px,  /* negative space */
-      #F281F4 7px 8px,      /* thin line */
+      #000000 7px 8px,      /* thin line */
       transparent 8px 100%
     );
 }
 
 .console-body {
-  border: 1px solid #F281F4;
+  border: 1px solid #000000;
   padding: 1ch;
   width: 100%;
-  background-color: #001ed6;
-  color: #F281F4;
+  background-color: #FFFFFF;
+  color: #000000;
   box-sizing: border-box;
 }
 

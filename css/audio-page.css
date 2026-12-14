@@ -121,9 +121,10 @@ body::-webkit-scrollbar {
   align-items: center;
   gap: 0.6rem;
 
-  background: rgba(0,0,0, 0.5);
+  background: rgba(255,255,255, 0.8);
   opacity: 0;
   pointer-events: none;
+  z-index: 6;
 
   transition: opacity 0.15s ease;
 }
@@ -140,6 +141,9 @@ body::-webkit-scrollbar {
 
 .album-card:hover .album-overlay {
   opacity: 1;
+}
+
+.album-card:hover .album-overlay a {
   pointer-events: auto;
 }
 
