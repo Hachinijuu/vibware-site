@@ -126,3 +126,15 @@ a.app-button:hover { background: #555555; color: #FFFFFF; }
     width: 100%;
   }
 }
+
+/* STRUO GRID — icons always centred (unlike audio) */
+
+.audio-grid.struo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.struo-grid .album-title {
+  text-align: center;
+}
