@@ -177,3 +177,24 @@ a.app-button:hover { background: #555555; color: #FFFFFF; }
 .struo-grid .album-title {
   text-align: center;
 }
+
+/* struo year headers — full row, centred label between two rules */
+
+.struo-grid .year-header {
+  flex-basis: 100%;
+}
+
+.struo-grid .year-header::before {
+  content: "";
+  flex: 1;
+  height: 4px;
+  background: #000000;
+}
+
+.struo-grid .year-empty {
+  flex-basis: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #555555;
+}

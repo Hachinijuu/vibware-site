@@ -50,6 +50,30 @@ body::-webkit-scrollbar {
   display: none; /* Chrome / Safari */
 }
 
+/* YEAR HEADERS — span the whole grid, label + thick rule */
+
+.year-header {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+}
+
+.year-header:first-child {
+  margin-top: 0;
+}
+
+.year-header::after {
+  content: "";
+  flex: 1;
+  height: 4px;
+  background: #000000;
+}
+
 /* ALBUM SIZE — THIS LOCKS SCALE */
 
 .album-card {
