@@ -100,3 +100,57 @@
     width: 100%;
   }
 }
+
+/* ===== PER-RELEASE PALETTES =====
+   colours sampled from each cover; the class sits on <html>.
+   --bg = page, --fg = text, links, rules and logo */
+
+.theme-sprites   { --bg: #000000; --fg: #FFFFFF; }            /* inverted */
+.theme-summering { --bg: #03B6D7; --fg: #FFAA80; }            /* sky cyan + cover-logo orange */
+.theme-cathedral { --bg: #6B46C1; --fg: #E65BD4; }            /* majority purple + the fish pink */
+
+[class*="theme-"],
+[class*="theme-"] body,
+[class*="theme-"] .terminal,
+[class*="theme-"] .nav-strip,
+[class*="theme-"] .console-body {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+[class*="theme-"] .console-body {
+  border-color: var(--bg);
+}
+
+[class*="theme-"] .console-header {
+  background: linear-gradient(
+    to bottom,
+    var(--fg) 0 5px,
+    transparent 5px 7px,
+    var(--fg) 7px 8px,
+    transparent 8px 100%
+  );
+}
+
+[class*="theme-"] a:link,
+[class*="theme-"] a:visited,
+[class*="theme-"] .single-toggle {
+  color: var(--fg);
+}
+
+[class*="theme-"] a:hover,
+[class*="theme-"] .single-toggle:hover {
+  color: var(--fg);
+  opacity: 0.7;
+}
+
+/* logo: paint it with --fg through the PNG's alpha */
+[class*="theme-"] .logo-link {
+  background-color: var(--fg);
+  -webkit-mask: url('../assets/images/access_logo.png') center / contain no-repeat;
+          mask: url('../assets/images/access_logo.png') center / contain no-repeat;
+}
+
+[class*="theme-"] .logo-link img {
+  visibility: hidden;
+}
